@@ -1,0 +1,20 @@
+# API Keys - nunca subir
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Entorno virtual
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Resultados locales
+data/results/
+.env
