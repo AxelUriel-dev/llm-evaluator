@@ -1,0 +1,10 @@
+{"id": "g001", "prompt": "¿Cuál es la capital de Francia?", "expected": "París", "category": "general"}
+{"id": "g002", "prompt": "¿Cuánto es 15 multiplicado por 17?", "expected": "255", "category": "matemáticas"}
+{"id": "g003", "prompt": "¿Qué es la fotosíntesis?", "expected": "Proceso por el cual las plantas convierten luz solar en energía", "category": "general"}
+{"id": "g004", "prompt": "¿En qué año llegó el hombre a la luna?", "expected": "1969", "category": "general"}
+{"id": "g005", "prompt": "Escribe una función en Python que calcule el factorial de un número", "expected": "def factorial(n): return 1 if n <= 1 else n * factorial(n-1)", "category": "código"}
+{"id": "g006", "prompt": "¿Cuál es el planeta más grande del sistema solar?", "expected": "Júpiter", "category": "general"}
+{"id": "g007", "prompt": "¿Cuánto es la raíz cuadrada de 144?", "expected": "12", "category": "matemáticas"}
+{"id": "g008", "prompt": "¿Qué es un algoritmo?", "expected": "Conjunto de pasos ordenados para resolver un problema", "category": "código"}
+{"id": "g009", "prompt": "¿Cuál es el país más grande del mundo por superficie?", "expected": "Rusia", "category": "general"}
+{"id": "g010", "prompt": "Explica qué es una API en términos simples", "expected": "Interfaz que permite comunicación entre diferentes aplicaciones", "category": "código"}
